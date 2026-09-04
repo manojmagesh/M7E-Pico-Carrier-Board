@@ -1,0 +1,15 @@
+(kicad_sch
+	(version 20250114)
+	(generator "easyeda_pro_to_kicad")
+	(generator_version "9.0")
+	(uuid "49f67272-d8a4-584b-9ab5-aa4f8debbe89")
+	(paper "A4")
+	(title_block
+		(title "m7epico_1")
+	)
+	(sheet_instances
+		(path "/106b32b6-96d5-5367-aa78-4a65856c5f80/49f67272-d8a4-584b-9ab5-aa4f8debbe89"
+			(page "2")
+		)
+	)
+)

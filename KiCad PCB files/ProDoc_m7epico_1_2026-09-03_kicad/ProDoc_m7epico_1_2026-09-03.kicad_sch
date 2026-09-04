@@ -1,0 +1,60 @@
+(kicad_sch
+	(version 20250114)
+	(generator "easyeda_pro_to_kicad")
+	(generator_version "9.0")
+	(uuid "106b32b6-96d5-5367-aa78-4a65856c5f80")
+	(paper "A4")
+	(title_block
+		(title "m7epico_1")
+	)
+	(lib_symbols)
+	(sheet
+		(at 80 70)
+		(size 25.4 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "49f67272-d8a4-584b-9ab5-aa4f8debbe89")
+		(property "Sheetname" "Sheet"
+			(at 80 69.2888 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.1524)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ProDoc_m7epico_1_2026-09-03_sheet_1.kicad_sch"
+			(at 80 83.4112 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.1524)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ProDoc_m7epico_1_2026-09-03"
+				(path "/106b32b6-96d5-5367-aa78-4a65856c5f80"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)
